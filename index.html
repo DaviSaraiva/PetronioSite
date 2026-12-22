@@ -165,14 +165,131 @@
           </div>
           <div class="col-md-6 col-lg-4">
             <article class="card project-card h-100">
-              <!-- Substitua o espaço por uma imagem em assets/img/projetos/ com texto alternativo. -->
-              <div class="photo-placeholder project-media media-robotica">
-                <span class="photo-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 7V3m-4 9v1m8-1v1m-6 3h4M2 11v5m20-5v5"/></svg></span>
-                <span>Foto do projeto em breve</span>
+              <div id="carrosselDiaD" class="carousel slide project-carousel" aria-label="Fotos do Dia D - Feira das profissões">
+                <div class="carousel-inner">
+                  <!-- Fotos da feira em assets/img/DiaD/. As versões compatíveis das HEIC estão em web/. -->
+                  <div class="carousel-item active">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 1 de 18 da feira">
+                      <img src="assets/img/DiaD/01bb3d1f-2bbf-4069-957f-3322bfe5bd7c.jpg"
+                        alt="Entrada decorada com o painel Dia D — Feira de Profissões" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 2 de 18 da feira">
+                      <img src="assets/img/DiaD/0a146a94-e355-4249-90bf-38a1303dd1b1.jpg"
+                        alt="Visitantes acompanham uma apresentação em sala com iluminação azul" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 3 de 18 da feira">
+                      <img src="assets/img/DiaD/26C76FB1-0DB1-4AB8-B740-965ABF74F86B.jpg"
+                        alt="Grupo com jalecos posa no laboratório durante a feira" width="1320" height="2346" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 4 de 18 da feira">
+                      <img src="assets/img/DiaD/2a71e1fa-0388-4060-b767-fdcb843dc19f.jpg"
+                        alt="Notebook e protótipo eletrônico sobre uma mesa de exposição" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 5 de 18 da feira">
+                      <img src="assets/img/DiaD/33774146-2765-44D2-8B64-BC84DED73848.jpg"
+                        alt="Estudante apresenta um protótipo diante do painel de robótica" width="1320" height="2346" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 6 de 18 da feira">
+                      <img src="assets/img/DiaD/346c3d5a-8a30-4f19-a04c-c352c5dbd5f6.jpg"
+                        alt="Tela de computador exibe uma apresentação durante a feira" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 7 de 18 da feira">
+                      <img src="assets/img/DiaD/3dfe05f8-e3ed-4bdc-ba5e-dce72c0dcc97.jpg"
+                        alt="Estudantes circulam pelos estandes de uma sala decorada" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 8 de 18 da feira">
+                      <img src="assets/img/DiaD/74ea8790-6d25-4783-a773-e2e984ee74ab.jpg"
+                        alt="Vista do portão da escola com decoração de balões verdes e brancos" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 9 de 18 da feira">
+                      <img src="assets/img/DiaD/9f6fa622-59a7-4425-8ff9-dc92eba77ba0.jpg"
+                        alt="Entrada da feira decorada com um arco de balões" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 10 de 18 da feira">
+                      <img src="assets/img/DiaD/bb4ed955-1e31-4bd1-852f-625f5cc02ead.jpg"
+                        alt="Público reunido em torno dos projetos na sala de Desenvolvimento de Sistemas" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 11 de 18 da feira">
+                      <img src="assets/img/DiaD/d0ba1329-c880-4b31-b882-5c7d9347ca77.jpg"
+                        alt="Estudantes de jaleco apresentam materiais em uma mesa de exposição" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 12 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_5949.jpg"
+                        alt="Grupo reunido atrás de uma mesa com os trabalhos da feira" width="1600" height="1200" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 13 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_5957.jpg"
+                        alt="Duas participantes posam diante do painel de robótica" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 14 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_5974.jpg"
+                        alt="Estudantes de jaleco posam em grupo no laboratório" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 15 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_5980%20%281%29.jpg"
+                        alt="Três participantes de jaleco posam junto à bancada do laboratório" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 16 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_6003.jpg"
+                        alt="Participantes reunidos atrás de uma mesa com materiais expostos" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 17 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_6016.jpg"
+                        alt="Participantes posam na área de apresentação de robótica" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                  <div class="carousel-item">
+                    <button class="project-photo-button" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD" aria-label="Ampliar foto 18 de 18 da feira">
+                      <img src="assets/img/DiaD/web/IMG_6024.jpg"
+                        alt="Duas estudantes de jaleco posam no laboratório" width="1200" height="1600" loading="lazy">
+                    </button>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselDiaD" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Foto anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselDiaD" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Próxima foto</span>
+                </button>
               </div>
               <div class="card-body">
-                <h3>Projeto de Robótica</h3>
-                <p>Espaço para compartilhar protótipos, testes e soluções desenvolvidas em atividades de robótica.</p>
+                <h3>Dia D - Feira das profissões</h3>
+                <p>Em <time datetime="2016-11-26">26/11/2016</time>, os alunos de Análises Clínicas, Farmácia e Desenvolvimento de Sistemas apresentaram seus projetos na feira das profissões do colégio.</p>
+                <button class="btn btn-school mt-3" type="button" data-bs-toggle="modal" data-bs-target="#modalDiaD">Ver fotos e detalhes</button>
               </div>
             </article>
           </div>
@@ -372,6 +489,31 @@
               <span class="visually-hidden">Foto anterior</span>
             </button>
             <button class="carousel-control-next" type="button" data-bs-target="#carrosselModalSaude" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Próxima foto</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalDiaD" data-project-carousel="#carrosselDiaD" tabindex="-1" aria-labelledby="tituloModalDiaD" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h4" id="tituloModalDiaD">Dia D - Feira das profissões</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar projeto"></button>
+        </div>
+        <div class="modal-body">
+          <p>No dia <time datetime="2016-11-26">26/11/2016</time>, o CETI Petrônio Portella realizou o Dia D - Feira das profissões, com a apresentação de vários projetos dos alunos dos cursos de Análises Clínicas, Farmácia e Desenvolvimento de Sistemas.</p>
+          <p>A feira foi um momento de compartilhar conhecimentos e mostrar como os conteúdos estudados podem ganhar forma em atividades práticas. Entre apresentações, demonstrações e conversas com os visitantes, os estudantes tiveram a oportunidade de explicar suas ideias, trabalhar em equipe e aproximar a comunidade escolar das diferentes áreas de formação. As fotos registram os projetos, os participantes e os espaços preparados para esse encontro.</p>
+          <div id="carrosselModalDiaD" class="carousel project-carousel project-carousel-expanded" aria-label="Fotos ampliadas do Dia D - Feira das profissões">
+            <div class="carousel-inner" aria-live="polite"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrosselModalDiaD" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Foto anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carrosselModalDiaD" data-bs-slide="next">
               <span class="carousel-control-next-icon" aria-hidden="true"></span>
               <span class="visually-hidden">Próxima foto</span>
             </button>
