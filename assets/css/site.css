@@ -499,8 +499,8 @@ img { max-width: 100%; }
   object-fit: contain;
   background: var(--deep);
 }
-.gallery-caption { padding: 1.2rem 1.4rem 4rem; background: var(--deep); color: white; font-weight: 650; }
-.school-carousel .carousel-indicators { margin-bottom: .75rem; flex-wrap: wrap; row-gap: .35rem; }
+.gallery-caption { padding: 1.2rem 1.4rem; background: var(--deep); color: white; font-weight: 650; }
+.school-carousel .carousel-indicators { position: static; margin: 0; padding: .5rem 1rem 1rem; flex-wrap: wrap; row-gap: .35rem; background: var(--deep); }
 .school-carousel .carousel-indicators button { width: clamp(1rem, 5vw, 2rem); height: .65rem; }
 .school-carousel .carousel-control-prev,
 .school-carousel .carousel-control-next {
